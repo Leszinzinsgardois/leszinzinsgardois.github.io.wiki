@@ -1,1 +1,1 @@
-Welcome to the leszinzinsgardois.github.io wiki!
+Création du manuel en cours!
